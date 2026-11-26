@@ -5,6 +5,11 @@
         <name>ApexClass</name>
     </types>
     <types>
+        <members>NovaHome_Warranty_No_Context</members>
+        <members>NovaHome_Warranty_With_Policy</members>
+        <name>GenAiPromptTemplate</name>
+    </types>
+    <types>
         <members>NovaHome_Agent_Access</members>
         <members>NovaHome_Integration_Access</members>
         <name>PermissionSet</name>
