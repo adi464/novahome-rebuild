@@ -50,4 +50,3 @@ NovaHomeAccessTest: 2/2 passed (100%). Evidence: docs/day03-restricted-user-test
 - Master-detail vs lookup, and how detail permissions depend on the master.
 
 ---
-Prepared with help from a tutor; all steps performed by me.

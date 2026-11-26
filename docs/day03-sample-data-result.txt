@@ -1,0 +1,7 @@
+Day 3 - sample data load (copied from my terminal, 26 Nov 2026 20:23 IST)
+
+PS C:\Users\Aditya\Documents\novahome-rebuild> sf apex run --file scripts\load-day03-sample-data.apex -o novahome-official | Select-String "RESULT|Error|error"
+06:53:26.83 (952055291)|USER_DEBUG|[89]|ERROR|RESULT: created 56 records (8 accounts, 8 contacts, 6 products, 8 orders, 8 members, 10 warranties, 8 shipments)
+
+First attempt failed at compile time ("field 'Description' can not be filtered in a query call");
+nothing was created. Fixed line 4 to check by household names, then re-ran (above).

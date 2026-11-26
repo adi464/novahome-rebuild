@@ -35,4 +35,3 @@
 - Check the files (and git status) before committing.
 
 ---
-Prepared with help from a tutor; all steps performed by me.
