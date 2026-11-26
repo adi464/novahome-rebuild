@@ -1,0 +1,68 @@
+{
+    "records":  [
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc1"
+                                       },
+                        "Name":  "Mehta Household",
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc2"
+                                       },
+                        "Name":  "Nair Household",
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc3"
+                                       },
+                        "Name":  "Kulkarni Household",
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc4"
+                                       },
+                        "Name":  "Iyer Household",
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc5"
+                                       },
+                        "Name":  "Joshi Household",
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc6"
+                                       },
+                        "Name":  "Rao Household",
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc7"
+                                       },
+                        "Name":  "Singh Household",
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Account",
+                                           "referenceId":  "Acc8"
+                                       },
+                        "Name":  "Desai Household",
+                        "Description":  "NovaHome sample data"
+                    }
+                ]
+}

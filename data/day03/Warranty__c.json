@@ -1,0 +1,154 @@
+{
+    "records":  [
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War1"
+                                       },
+                        "Account__c":  "@Acc1",
+                        "Contact__c":  "@Con1",
+                        "Order__c":  "@Ord1",
+                        "Product__c":  "@Prod1",
+                        "Product_Category__c":  "Furniture",
+                        "Serial_Number__c":  "NH-SN-1001",
+                        "Start_Date__c":  "2026-11-06",
+                        "End_Date__c":  "2029-11-05",
+                        "Status__c":  "Active"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War2"
+                                       },
+                        "Account__c":  "@Acc1",
+                        "Contact__c":  "@Con1",
+                        "Order__c":  "@Ord1",
+                        "Product__c":  "@Prod4",
+                        "Product_Category__c":  "Large Appliance",
+                        "Serial_Number__c":  "NH-SN-1002",
+                        "Start_Date__c":  "2026-11-06",
+                        "End_Date__c":  "2030-11-05",
+                        "Status__c":  "Active"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War3"
+                                       },
+                        "Account__c":  "@Acc2",
+                        "Contact__c":  "@Con2",
+                        "Order__c":  "@Ord2",
+                        "Product__c":  "@Prod2",
+                        "Product_Category__c":  "Furniture",
+                        "Serial_Number__c":  "NH-SN-1003",
+                        "Start_Date__c":  "2026-10-12",
+                        "End_Date__c":  "2028-10-11",
+                        "Status__c":  "Active"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War4"
+                                       },
+                        "Account__c":  "@Acc3",
+                        "Contact__c":  "@Con3",
+                        "Order__c":  "@Ord3",
+                        "Product__c":  "@Prod6",
+                        "Product_Category__c":  "Small Appliance",
+                        "Serial_Number__c":  "NH-SN-1004",
+                        "Start_Date__c":  "2026-08-28",
+                        "End_Date__c":  "2027-08-27",
+                        "Status__c":  "Active"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War5"
+                                       },
+                        "Account__c":  "@Acc4",
+                        "Contact__c":  "@Con4",
+                        "Order__c":  "@Ord4",
+                        "Product__c":  "@Prod3",
+                        "Product_Category__c":  "Furniture",
+                        "Serial_Number__c":  "NH-SN-1005",
+                        "Start_Date__c":  "2026-06-29",
+                        "End_Date__c":  "2029-06-28",
+                        "Status__c":  "Claimed"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War6"
+                                       },
+                        "Account__c":  "@Acc4",
+                        "Contact__c":  "@Con4",
+                        "Order__c":  "@Ord4",
+                        "Product__c":  "@Prod5",
+                        "Product_Category__c":  "Large Appliance",
+                        "Serial_Number__c":  "NH-SN-1006",
+                        "Start_Date__c":  "2026-06-29",
+                        "End_Date__c":  "2030-06-28",
+                        "Status__c":  "Active"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War7"
+                                       },
+                        "Account__c":  "@Acc5",
+                        "Contact__c":  "@Con5",
+                        "Order__c":  "@Ord5",
+                        "Product__c":  "@Prod4",
+                        "Product_Category__c":  "Large Appliance",
+                        "Serial_Number__c":  "NH-SN-1007",
+                        "Start_Date__c":  "2026-05-10",
+                        "End_Date__c":  "2029-05-09",
+                        "Status__c":  "Active"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War8"
+                                       },
+                        "Account__c":  "@Acc6",
+                        "Contact__c":  "@Con6",
+                        "Order__c":  "@Ord6",
+                        "Product__c":  "@Prod6",
+                        "Product_Category__c":  "Small Appliance",
+                        "Serial_Number__c":  "NH-SN-1008",
+                        "Start_Date__c":  "2026-03-11",
+                        "End_Date__c":  "2027-03-10",
+                        "Status__c":  "Active"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War9"
+                                       },
+                        "Account__c":  "@Acc7",
+                        "Contact__c":  "@Con7",
+                        "Order__c":  "@Ord7",
+                        "Product__c":  "@Prod6",
+                        "Product_Category__c":  "Small Appliance",
+                        "Serial_Number__c":  "NH-SN-1009",
+                        "Start_Date__c":  "2025-10-22",
+                        "End_Date__c":  "2026-10-21",
+                        "Status__c":  "Expired"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Warranty__c",
+                                           "referenceId":  "War10"
+                                       },
+                        "Account__c":  "@Acc8",
+                        "Contact__c":  "@Con8",
+                        "Order__c":  "@Ord8",
+                        "Product__c":  "@Prod1",
+                        "Product_Category__c":  "Furniture",
+                        "Serial_Number__c":  "NH-SN-1010",
+                        "Start_Date__c":  "2026-10-27",
+                        "End_Date__c":  "2029-10-26",
+                        "Status__c":  "Active"
+                    }
+                ]
+}

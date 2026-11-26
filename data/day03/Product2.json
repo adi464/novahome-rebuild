@@ -1,0 +1,64 @@
+{
+    "records":  [
+                    {
+                        "attributes":  {
+                                           "type":  "Product2",
+                                           "referenceId":  "Prod1"
+                                       },
+                        "Name":  "Oslo 3-Seater Sofa",
+                        "ProductCode":  "NH-P01",
+                        "IsActive":  true,
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Product2",
+                                           "referenceId":  "Prod2"
+                                       },
+                        "Name":  "Teak Dining Table",
+                        "ProductCode":  "NH-P02",
+                        "IsActive":  true,
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Product2",
+                                           "referenceId":  "Prod3"
+                                       },
+                        "Name":  "Queen Bed Frame",
+                        "ProductCode":  "NH-P03",
+                        "IsActive":  true,
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Product2",
+                                           "referenceId":  "Prod4"
+                                       },
+                        "Name":  "FrostFree Refrigerator 340L",
+                        "ProductCode":  "NH-P04",
+                        "IsActive":  true,
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Product2",
+                                           "referenceId":  "Prod5"
+                                       },
+                        "Name":  "FrontLoad Washer 7kg",
+                        "ProductCode":  "NH-P05",
+                        "IsActive":  true,
+                        "Description":  "NovaHome sample data"
+                    },
+                    {
+                        "attributes":  {
+                                           "type":  "Product2",
+                                           "referenceId":  "Prod6"
+                                       },
+                        "Name":  "AeroFry Air Fryer",
+                        "ProductCode":  "NH-P06",
+                        "IsActive":  true,
+                        "Description":  "NovaHome sample data"
+                    }
+                ]
+}

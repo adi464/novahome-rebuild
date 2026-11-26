@@ -1,9 +1,9 @@
 // Removes the OLD sample records loaded on 22 Nov (not yours).
 // Step 1: run with DELETE_NOW = false -> only counts.
 // Step 2: change to true and run again -> deletes.
-Boolean DELETE_NOW = true;
-Datetime a = Datetime.newInstanceGmt(2026, 11, 22, 11, 40, 0);
-Datetime b = Datetime.newInstanceGmt(2026, 11, 22, 11, 50, 0);
+Boolean DELETE_NOW = false;
+Datetime a = Datetime.newInstanceGmt(2026, 11, 26, 14, 50, 0);
+Datetime b = Datetime.newInstanceGmt(2026, 11, 26, 14, 57, 0);
 List<String> objs = new List<String>{
     'Shipment__c', 'Warranty__c', 'Loyalty_Member__c',
     'Order', 'Contact', 'Product2', 'Account'
