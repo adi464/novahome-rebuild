@@ -27,10 +27,13 @@ Scripts: make-warranty.ps1, make-shipment.ps1, make-loyalty.ps1
 - Script: make-permsets.ps1
 
 ## 3. Sample data (synthetic)
-56 records via scripts/load-day03-sample-data.apex:
-8 accounts, 8 contacts, 6 products, 8 orders, 8 loyalty members, 10 warranties, 8 shipments.
+56 records: 8 accounts, 8 contacts, 6 products, 8 orders, 8 loyalty members, 10 warranties, 8 shipments.
+Final load: data/day03/*.json + novahome-plan.json via "sf data import tree"
+(scripts/make-day03-data.ps1 writes the files). This replaced a first load done
+with scripts/load-day03-sample-data.apex, which was removed with cleanup-day03.apex.
 Warranty end dates follow NovaHome policy: furniture 2y, large appliance 3y,
-small appliance 1y, Gold members +1y. Safe to re-run (no duplicates).
+small appliance 1y, Gold members +1y. Result: 8 Active, 1 Expired, 1 Claimed.
+Evidence: docs/day03-import-tree-result.txt
 
 ## 4. Restricted-user test
 NovaHomeAccessTest: 2/2 passed (100%). Evidence: docs/day03-restricted-user-test.txt
