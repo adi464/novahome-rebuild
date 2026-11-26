@@ -20,6 +20,9 @@
         <members>Case</members>
         <members>Order</members>
         <members>Product2</members>
+        <members>Warranty__c</members>
+        <members>Loyalty_Member__c</members>
+        <members>Shipment__c</members>
         <name>CustomObject</name>
     </types>
     <version>68.0</version>
