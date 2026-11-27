@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Set_Store_Hours</name>
+        <label>Set Store Hours</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>StoreHours</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>HoursForCity</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>END_ELEMENT_1</targetReference>
+        </connector>
+    </assignments>
+    <ends>
+        <name>END_ELEMENT_1</name>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+    </ends>
+    <environments>Default</environments>
+    <formulas>
+        <name>HoursForCity</name>
+        <dataType>String</dataType>
+        <expression>IF(CONTAINS(LOWER({!City}), &quot;pune&quot;), &quot;NovaHome Pune (Viman Nagar): Mon-Sat 10:00 AM - 9:00 PM, Sun 11:00 AM - 7:00 PM&quot;,
+IF(CONTAINS(LOWER({!City}), &quot;mumbai&quot;), &quot;NovaHome Mumbai (Andheri): Mon-Sun 10:00 AM - 10:00 PM&quot;,
+IF(OR(CONTAINS(LOWER({!City}), &quot;bengaluru&quot;), CONTAINS(LOWER({!City}), &quot;bangalore&quot;)), &quot;NovaHome Bengaluru (Whitefield): Mon-Sat 10:00 AM - 9:00 PM, closed on Sunday&quot;,
+&quot;NovaHome has stores in Pune, Mumbai and Bengaluru. Online support is available 24/7.&quot;)))</expression>
+    </formulas>
+    <interviewLabel>Get Store Hours {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Get Store Hours</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Set_Store_Hours</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>City</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>StoreHours</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>
