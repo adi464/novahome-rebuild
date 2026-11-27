@@ -1,0 +1,7 @@
+﻿
+Execute Anonymous: System.debug(LoggingLevel.ERROR, 'RESULT status: ' + res.getStatusCode());
+Execute Anonymous: System.debug(LoggingLevel.ERROR, 'RESULT record: id=' + user.get('id') + ', name=' + user.get('name')
+23:12:17.52 (148565329)|USER_DEBUG|[6]|ERROR|RESULT status: 200
+23:12:17.52 (149493834)|USER_DEBUG|[9]|ERROR|RESULT record: id=1, name=Leanne Graham, email=Sincere@april.biz, city=Gwenborough
+
+
