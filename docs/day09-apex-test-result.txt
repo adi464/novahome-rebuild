@@ -1,0 +1,17 @@
+sf apex run test --class-names WarrantyEligibilityServiceTest --code-coverage --result-format human --wait 10 -o novahome-official
+Run on Wed 2 Dec 2026, Test Run Id 707gL00001h6nlB
+
+WarrantyEligibilityServiceTest.activeWarrantyIsEligible                    Pass
+WarrantyEligibilityServiceTest.claimedWarrantyIsNotEligible                Pass
+WarrantyEligibilityServiceTest.emailAndSerialAreCaseInsensitiveAndTrimmed  Pass
+WarrantyEligibilityServiceTest.expiredWarrantyIsNotEligible                Pass
+WarrantyEligibilityServiceTest.handlesManyRequestsInOneCall                Pass
+WarrantyEligibilityServiceTest.missingInputAsksForBoth                     Pass
+WarrantyEligibilityServiceTest.otherContactOnSameAccountIsAllowed          Pass
+WarrantyEligibilityServiceTest.unknownSerialIsNotFound                     Pass
+WarrantyEligibilityServiceTest.wrongEmailRevealsNothing                    Pass
+
+Apex Code Coverage by Class
+WarrantyEligibilityService  100%
+
+Outcome Passed · Pass Rate 100% · Org Wide Coverage 100%

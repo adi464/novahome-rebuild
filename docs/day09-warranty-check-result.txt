@@ -1,0 +1,7 @@
+sf apex run --file scripts/day09-warranty-check.apex -o novahome-official | Select-String "RESULT"
+Run on Wed 2 Dec 2026 against the Day 3 sample data (read-only)
+
+NH-SN-1001 / priya.mehta@example.com    -> found=true,  eligible=true,  status=Active,  end=2029-11-05 | Your Furniture is under warranty until 11/5/2029 (1069 days left).
+NH-SN-1001 / arjun.nair@example.com     -> found=false, eligible=false, status=null,    end=null       | I could not find a warranty for that serial number and email. Please check both and try again.
+NH-SN-1009 / harpreet.singh@example.com -> found=true,  eligible=false, status=Expired, end=2026-10-21 | This warranty has ended on 10/21/2026.
+NH-SN-9999 / priya.mehta@example.com    -> found=false, eligible=false, status=null,    end=null       | I could not find a warranty for that serial number and email. Please check both and try again.
